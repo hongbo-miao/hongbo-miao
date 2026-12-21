@@ -1,4 +1,4 @@
-This diagram shows the architecture of a personal research and development (R&D) lab that facilitates the sharing of knowledge. The lab is housed in this repository: https://github.com/hongbo-miao/lab
+A personal research and development (R&D) lab for exploring ideas and sharing knowledge. This repository serves as its home: [https://github.com/hongbo-miao/lab](https://github.com/hongbo-miao/lab)
 
 > [!NOTE]
 > The diagram here may take a moment to load. Please wait patiently.
