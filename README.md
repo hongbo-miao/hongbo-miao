@@ -1,3 +1,3 @@
 Exploring ideas, experimenting, and sharing knowledge in my [lab](https://github.com/hongbo-miao/lab).
 
-![Architecture](https://github.com/user-attachments/assets/b2b27614-d7df-41f8-9cc2-bd001e63a532)
+![Architecture](https://github.com/user-attachments/assets/8d3fc179-a1cb-4678-9721-b7fc76a5369d)
